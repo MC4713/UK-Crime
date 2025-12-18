@@ -1,0 +1,3 @@
+[submodule "uk-geojson"]
+	path = uk-geojson
+	url = https://github.com/martinjc/UK-GeoJSON

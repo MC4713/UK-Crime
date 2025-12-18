@@ -1,0 +1,10 @@
+numpy
+pandas
+geopandas
+matplotlib
+contextily
+scipy
+pillow
+shapely
+pyproj
+fiona
